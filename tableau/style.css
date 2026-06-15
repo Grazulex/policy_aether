@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=IM+Fell+English&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --brass:       #c8922a;
+  --brass-light: #d4a840;
+  --brass-dim:   #8a6020;
+  --brass-dark:  #4a3010;
+  --bg:          #0d0a05;
+  --bg-card:     #130e06;
+  --text:        #b89060;
+  --text-dim:    #6a4820;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'IM Fell English', Georgia, serif;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* ── HERO ─────────────────────────────────────────── */
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(13,10,5,0.5) 0%, rgba(13,10,5,0.92) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 0.75rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+.app-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 18px;
+  border: 2px solid var(--brass-dim);
+  box-shadow: 0 0 24px rgba(200,146,42,0.35);
+}
+
+h1 {
+  font-family: 'Cinzel', serif;
+  font-size: 2rem;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: var(--brass-light);
+  text-shadow: 0 0 30px rgba(200,146,42,0.4);
+}
+
+.subtitle {
+  font-size: 0.75rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--brass-dim);
+}
+
+/* ── CONTAINER ────────────────────────────────────── */
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+/* ── SECTIONS ─────────────────────────────────────── */
+
+section {
+  margin: 2rem 0;
+}
+
+h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.1rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--brass-light);
+  margin-bottom: 1rem;
+}
+
+p {
+  margin-bottom: 0.9rem;
+  color: var(--text);
+}
+
+em {
+  color: var(--brass-light);
+  font-style: italic;
+}
+
+strong {
+  color: var(--brass);
+}
+
+a {
+  color: var(--brass);
+  text-decoration: none;
+  border-bottom: 1px solid var(--brass-dark);
+  transition: color 0.15s, border-color 0.15s;
+}
+
+a:hover {
+  color: var(--brass-light);
+  border-bottom-color: var(--brass);
+}
+
+code {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  color: var(--brass-light);
+  background: rgba(200,146,42,0.08);
+  padding: 0.1rem 0.4rem;
+  border-radius: 3px;
+  border: 1px solid rgba(200,146,42,0.15);
+}
+
+ul {
+  padding-left: 1.5rem;
+  margin-bottom: 0.9rem;
+}
+
+ul li {
+  margin-bottom: 0.4rem;
+  color: var(--text);
+}
+
+ul li::marker {
+  color: var(--brass-dim);
+}
+
+/* ── TABLE ────────────────────────────────────────── */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.88rem;
+}
+
+th {
+  font-family: 'Cinzel', serif;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--brass-dim);
+  padding: 0.6rem 0.8rem;
+  border-bottom: 1px solid var(--brass-dark);
+  text-align: left;
+}
+
+td {
+  padding: 0.55rem 0.8rem;
+  border-bottom: 1px solid rgba(200,146,42,0.08);
+  color: var(--text);
+  vertical-align: top;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:hover td {
+  background: rgba(200,146,42,0.04);
+}
+
+/* ── DIVIDER ──────────────────────────────────────── */
+
+.gear-divider {
+  text-align: center;
+  color: var(--brass-dark);
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  margin: 1.5rem 0;
+  opacity: 0.6;
+}
+
+/* ── EFFECTIVE DATE ───────────────────────────────── */
+
+.effective {
+  font-size: 0.78rem;
+  color: var(--brass-dim);
+  letter-spacing: 1px;
+  margin-bottom: 1.25rem;
+}
+
+/* ── FOOTER ───────────────────────────────────────── */
+
+footer {
+  text-align: center;
+  padding-top: 2rem;
+}
+
+footer a {
+  font-family: 'Cinzel', serif;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  border: 1px solid var(--brass-dark);
+  padding: 0.5rem 1.25rem;
+  border-radius: 4px;
+  display: inline-block;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+footer a:hover {
+  border-color: var(--brass);
+  color: var(--brass-light);
+}
+
+.footer-copy {
+  margin-top: 1.25rem;
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  letter-spacing: 1px;
+}
+
+/* ── RESPONSIVE ───────────────────────────────────── */
+
+@media (max-width: 600px) {
+  h1 { font-size: 1.4rem; letter-spacing: 4px; }
+  .hero { height: 260px; }
+  .container { padding: 1.5rem 1rem 3rem; }
+  table { font-size: 0.8rem; }
+  td, th { padding: 0.45rem 0.5rem; }
+}
